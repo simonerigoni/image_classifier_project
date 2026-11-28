@@ -20,3 +20,4 @@ data/checkpoint.pth
 
 # pytest-cov stuff
 .coverage
+COVERAGE.md
