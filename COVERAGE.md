@@ -1,10 +1,7 @@
-| Name                                       |    Stmts |     Miss |    Cover |
-|------------------------------------------- | -------: | -------: | -------: |
-| tests\\\_\_init\_\_.py                     |        0 |        0 |     100% |
-| tests\\classifier\\\_\_init\_\_.py         |        0 |        0 |     100% |
-| tests\\classifier\\test\_predict.py        |        0 |        0 |     100% |
-| tests\\classifier\\test\_train.py          |        0 |        0 |     100% |
-| tests\\test\_config.py                     |        0 |        0 |     100% |
-| tests\\test\_dummy.py                      |        3 |        0 |     100% |
-| tests\\test\_image\_classifier\_project.py |        0 |        0 |     100% |
-| **TOTAL**                                  |    **3** |    **0** | **100%** |
+| Name                      |    Stmts |     Miss |   Cover |
+|-------------------------- | -------: | -------: | ------: |
+| src/\_\_init\_\_.py       |        0 |        0 |    100% |
+| src/classifier/predict.py |       84 |       52 |     38% |
+| src/classifier/train.py   |      152 |      103 |     32% |
+| src/config.py             |       29 |       14 |     52% |
+| **TOTAL**                 |  **265** |  **169** | **36%** |
