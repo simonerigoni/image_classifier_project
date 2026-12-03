@@ -13,8 +13,8 @@ dependencies = [
     "ipykernel>=7.1.0",
     "pandas>=2.3.3",
     "scikit-learn>=1.7.2",
-    "torch==2.13.0",
-    "torchvision==0.28.0",
+    "torch==2.14.1",
+    "torchvision==0.29.1",
 ]
 
 
