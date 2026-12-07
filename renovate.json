@@ -11,6 +11,13 @@
       ],
       "groupName": "pytorch",
       "allowedVersions": "/^[0-9]+(\\.[0-9]+)*$/"
+    },
+    {
+      "description": "Hold Python below 3.15 until PyTorch publishes cp315 wheels for every platform in the lock file (no cp315 wheel for torch 2.14.1 on PyPI, which macOS uses, and none yet for 2.15.0 on the cu130 index)",
+      "matchPackageNames": [
+        "python"
+      ],
+      "allowedVersions": "<3.15"
     }
   ]
 }
