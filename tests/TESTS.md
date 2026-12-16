@@ -18,7 +18,7 @@ From the root of the repository, after `uv sync`:
 - `tests/test_config.py`: the default configuration and the printed constants.
 - `tests/test_image_classifier_project.py`: the default and overridden command line arguments.
 
-`tests/test_config.py` also has an `if __name__ == "__main__":` block, which is tested too.
+`src/config.py` also has an `if __name__ == "__main__":` block, which is tested too.
 
 ## Fixtures
 
