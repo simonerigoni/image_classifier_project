@@ -3,6 +3,7 @@
 # python -m src.config
 
 
+PROJECT_NAME = "image_classifier_project"
 DATA_FOLDER = "data/"
 TRAIN_FOLDER = DATA_FOLDER + "flowers/train"
 TEST_FOLDER = DATA_FOLDER + "flowers/valid"
@@ -20,6 +21,7 @@ DEFAULT_GPU = True
 
 if __name__ == "__main__":
     print("Config")
+    print(f"{PROJECT_NAME = }")
     print(f"{DATA_FOLDER = }")
     print(f"{TRAIN_FOLDER = }")
     print(f"{TEST_FOLDER = }")
