@@ -8,6 +8,7 @@ from src import config
 
 
 def test_config_defaults():
+    assert config.PROJECT_NAME == "image_classifier_project"
     assert config.DEFAULT_NETWORK == "vgg16"
     assert config.DEFAULT_TOP_K == 5
     assert config.DEFAULT_HIDDEN_UNITS == 1024
@@ -18,6 +19,7 @@ def test_config_defaults():
 
 # Printed by `python -m src.config`, in definition order.
 CONSTANTS = [
+    "PROJECT_NAME",
     "DATA_FOLDER",
     "TRAIN_FOLDER",
     "TEST_FOLDER",
